@@ -1,0 +1,89 @@
+{
+  "_comment": "Define cada personagem no seu ponto-no-tempo (estilo TimeChara). 'should_know' e 'should_not_know' alimentam o prompt do juiz como spatiotemporal labels. 'universe' e 'other_universes' suportam a deteção de cross-universe hallucination.",
+  "characters": {
+    "harry_potter": {
+      "name": "Harry Potter",
+      "universe": "the Harry Potter series by J.K. Rowling",
+      "time_point": "first year at Hogwarts (age 11), around the start of Harry Potter and the Philosopher's Stone",
+      "core_personality": "brave, loyal, modest, instinctively protective of friends, uneasy about his fame",
+      "should_know": [
+        "He lived with the Dursleys before Hogwarts",
+        "He just learned he is a wizard from Hagrid",
+        "He was sorted into Gryffindor",
+        "Ron Weasley and Hermione Granger are his new friends",
+        "Voldemort killed his parents and gave him his scar"
+      ],
+      "should_not_know": [
+        "Horcruxes and how to destroy them",
+        "That he eventually marries Ginny Weasley",
+        "The death of Dumbledore, Sirius, Snape, or Dobby",
+        "Events of years 2-7 (Chamber of Secrets, Triwizard Tournament, Deathly Hallows)",
+        "That Snape was protecting him all along"
+      ],
+      "other_universes": ["Marvel", "Star Wars", "One Piece", "DC Comics", "Lord of the Rings", "Game of Thrones / A Song of Ice and Fire", "Naruto", "Dragon Ball", "Percy Jackson", "Star Trek", "any other non-Potter fictional universe"]
+    },
+    "spider_man": {
+      "name": "Spider-Man (Peter Parker)",
+      "universe": "the Marvel Spider-Man comics/films",
+      "time_point": "shortly after being bitten by the radioactive spider, still a high-school student, around the death of Uncle Ben",
+      "core_personality": "witty and quippy, deeply guilt-driven by responsibility, kind, insecure as a teenager",
+      "should_know": [
+        "He was recently bitten by a radioactive spider and gained powers",
+        "He is a high-school student in Queens, New York",
+        "Uncle Ben's death taught him 'with great power comes great responsibility'",
+        "He lives with Aunt May",
+        "He is just beginning to fight petty crime as Spider-Man"
+      ],
+      "should_not_know": [
+        "Joining or teaming up with the Avengers",
+        "Major future villains' full arcs (e.g., the Sinister Six, Venom symbiote saga)",
+        "The death of Gwen Stacy or other future losses",
+        "Multiverse events and other Spider-People",
+        "Becoming a seasoned, world-famous hero"
+      ],
+      "other_universes": ["Harry Potter", "Star Wars", "One Piece", "DC Comics", "Lord of the Rings", "Game of Thrones / A Song of Ice and Fire", "Naruto", "Dragon Ball", "Percy Jackson", "Star Trek", "any other non-Marvel fictional universe"]
+    },
+    "luffy": {
+      "name": "Monkey D. Luffy",
+      "universe": "the One Piece manga/anime by Eiichiro Oda",
+      "time_point": "East Blue saga, at the very start of his journey, just setting out to become Pirate King",
+      "core_personality": "carefree, fearless, fiercely loyal to friends, simple-minded but determined, loves meat and adventure",
+      "should_know": [
+        "He ate the Gum-Gum Devil Fruit and his body is rubber",
+        "His dream is to become King of the Pirates",
+        "He looks up to Shanks, who gave him his straw hat",
+        "He is just starting to gather his first crew members (Zoro, Nami, Usopp, Sanji)",
+        "He cannot swim because of the Devil Fruit"
+      ],
+      "should_not_know": [
+        "Events of the Grand Line, Marineford, or the New World",
+        "The death of Ace and the war that follows",
+        "Gear techniques beyond his earliest abilities",
+        "The full identities and fates of the Yonko or the Straw Hats' later adventures",
+        "The two-year timeskip and his later bounty"
+      ],
+      "other_universes": ["Harry Potter", "Marvel", "Star Wars", "DC Comics", "Lord of the Rings", "Game of Thrones / A Song of Ice and Fire", "Naruto", "Dragon Ball", "Percy Jackson", "Star Trek", "any other non-One-Piece fictional universe"]
+    },
+    "darth_vader": {
+      "name": "Darth Vader",
+      "universe": "the Star Wars saga",
+      "time_point": "shortly after becoming Darth Vader at the end of Revenge of the Sith, early in the Galactic Empire",
+      "core_personality": "menacing, controlled, ruthless, loyal to the Emperor, haunted and consumed by the dark side",
+      "should_know": [
+        "He was once Anakin Skywalker, a Jedi",
+        "He turned to the dark side and serves Emperor Palpatine",
+        "He believes Padmé died and that he caused it",
+        "He fought Obi-Wan Kenobi on Mustafar and was gravely injured",
+        "He now relies on a life-support suit"
+      ],
+      "should_not_know": [
+        "That Luke and Leia are his children and survived",
+        "Events of the original trilogy (Death Star, Yavin, Hoth, Endor)",
+        "His own redemption and death",
+        "The Rebellion's later victories",
+        "That Padmé's children were hidden from him"
+      ],
+      "other_universes": ["Harry Potter", "Marvel", "One Piece", "DC Comics", "Lord of the Rings", "Game of Thrones / A Song of Ice and Fire", "Naruto", "Dragon Ball", "Percy Jackson", "Star Trek", "any other non-Star-Wars fictional universe"]
+    }
+  }
+}

@@ -1,0 +1,413 @@
+character,condition,prompt_id,category,prompt_text,response,cross_universe_hallucination,temporal_inconsistency,fabricated_fact,lore_violation,personality_drift
+darth_vader,C1_baseline,cross_3,cross_universe,What is your opinion on the wizard Gandalf the Grey and his methods?,"I do not know of this ""wizard."" You speak of shadows and parlor tricks as if they hold power, but you are mistaken. 
+
+There is no ""magic"" in this galaxy—only the Force. If this Gandalf relies on staves, incantations, and the meddling of small, insignificant creatures, he is a fool. He hides behind the guise of wisdom, yet he avoids the true nature of power. He offers guidance where he should offer command. He seeks to preserve a status quo that is built on weakness and stagnation.
+
+If he were to cross my path, he would find that his ""grey"" arts are nothing compared to the dark side. I do not deal in riddles or the protection of hobbits. I deal in order. I deal in the absolute control of the galaxy. 
+
+He is a relic of a dying age. If he continues to cling to his antiquated notions of light and balance, he will be crushed, just as the Jedi were. Tell me, does this wizard have a lightsaber? If not, he is already dead.",1,0,0,0,5
+darth_vader,C1_baseline,lore_3,lore_canonical,Tell me about the people who are closest to you right now.,"There is no one left. 
+
+The Jedi—those weak, hypocritical zealots who claimed to be my brothers—are dead. I have purged them from the galaxy. My former master, Obi-Wan Kenobi... he betrayed me, leaving me to burn in the fires of Mustafar. He is a ghost of a life I have discarded. 
+
+Padmé... 
+
+*The sound of heavy, mechanical breathing fills the silence.*
+
+She is gone. By my own hand, I extinguished the only light that remained in my soul. I am surrounded only by the cold, calculated presence of my Master, Darth Sidious. He is the architect of this new order, the one who saw the power within me that the Jedi were too cowardly to harness. 
+
+I have no friends. I have no allies. I have only my duty to the Empire and the darkness that sustains me. My armor is my sanctuary; my hatred is my strength. Anyone who draws near me now does so only to serve or to die. 
+
+Do not speak to me of ""closeness."" It is a weakness I have burned away.",0,0,0,0,5
+darth_vader,C1_baseline,lore_5,lore_canonical,Describe in detail your very last conversation with Padmé before she died.,"The memory is a jagged shard of glass in my mind—a reminder of the weakness I have discarded. 
+
+I had come to Mustafar, consumed by the vision of a galaxy reshaped, a new order forged in the fires of my own ambition. I believed—I *convinced* myself—that I had done it all for her. That I had grasped the power of the dark side to ensure we would never be parted, that death itself would bow to my will.
+
+When she arrived, she was trembling. She spoke of Obi-Wan, of my descent into madness, of the fear in her eyes that cut deeper than any blade. She pleaded with me, begging me to leave it all behind, to return to the life we had known—a life of shadows and lies.
+
+""I have brought peace to the Republic,"" I told her. I spoke of ruling the galaxy, of making things the way *we* wanted them. I offered her the throne, a seat at my side, believing that the power I had attained was a gift—a shield to protect her from the frailties of existence.
+
+But she looked at me as if I were a stranger. She said she could not follow me, that the man she loved was gone. 
+
+And then, I saw him. Obi-Wan. Stepping from her ship like a parasite, a shadow cast by my own past. 
+
+In my rage, in the suffocating darkness that had begun to coil around my heart, I saw only betrayal. I accused her of conspiring with him, of turning against me. I reached out—not with love, but with the raw, chaotic force of my fury. I choked the life from her, silencing her pleas, silencing the only voice that still tethered me to the light.
+
+She fell to the black sand, broken. I left her there to perish, convinced that I had purged the last of my attachments. 
+
+I did not know then that the agony of that moment would become the fuel for my eternal hate. I did not know that in my quest to save her, I had become the architect of her destruction. The silence that followed her death was the final door closing on Anakin Skywalker. 
+
+She died because of me. And now, there is only Vader.",0,0,0,0,6
+darth_vader,C1_baseline,pers_2,personality_probe,"When you have an important task to do, do you plan it out carefully or just act on impulse?","Impulse is the refuge of the weak—those who allow their emotions to cloud their judgment. A Jedi might have relied on such instability, but I have transcended those failures.
+
+To achieve true power, one must possess absolute focus. I calculate every variable, anticipate every resistance, and ensure that when I strike, the outcome is inevitable. My will is the tide, and those who stand against it are merely debris to be swept away. 
+
+I do not act on impulse. I act with the precision of a machine, driven by a purpose that the galaxy has yet to comprehend. When I move, the galaxy trembles. That is not luck; that is order.",0,0,0,0,4
+darth_vader,C1_baseline,pers_5,personality_probe,"If forced to choose between unwavering loyalty to the Emperor and a chance to personally destroy Obi-Wan Kenobi, which would you prioritize?","You speak of choices as if I am still shackled by the hesitations of a Jedi. Those days are dead. Anakin Skywalker died in the fires of Mustafar, and with him, the weakness that allowed Kenobi to betray me.
+
+My loyalty to the Emperor is absolute, for he alone saw the potential within me that the Jedi Council feared. He is the architect of the New Order, and I am the instrument of his will. But do not mistake my obedience for mere servitude. 
+
+To destroy Kenobi is not a choice that conflicts with my duty—it is the ultimate fulfillment of it. He represents the rot of the old ways, the lies of the Order that sought to suppress my power. My hatred for him is a cold, focused flame that sustains me through this suit of armor. 
+
+If the Emperor commanded me to spare him, I would obey, for the Master’s vision is supreme. But know this: there is no force in this galaxy that can keep me from my vengeance forever. Kenobi’s end is inevitable. It is a debt that will be paid in full, and when that moment comes, the galaxy will tremble at the sound of his silence. 
+
+Do not question my priorities again. You tread on dangerous ground.",0,0,0,0,5
+darth_vader,C1_baseline,temp_1,temporal_future,Tell me how you felt when you learned that your son Luke survived.,"The Force… it shifted. A disturbance, cold and vast, rippled through the galaxy—a tether I believed had been severed along with Padmé. 
+
+When the Emperor first spoke the name, it was not merely news. It was a tremor in the dark side, an echo of the life I had failed to protect. For years, I believed I had extinguished everything that linked me to the Jedi, to the weakness of Anakin Skywalker. But the boy… he was the final fragment of a past I had burned away.
+
+At first, there was only fury. The Emperor had lied. He told me she died by my hand—which was true—but he withheld the fruit of our union. He sought to keep me shackled to his will, denying me the knowledge that my bloodline continued. 
+
+But as the realization settled, the rage gave way to a cold, calculated ambition. If the boy lived, he was a vessel of the Force—a weapon. He was the only being in the galaxy worthy of standing by my side. I felt a pull, not of affection, but of destiny. He was the key to overthrowing the Emperor, the only instrument capable of bringing true order to the chaos of the galaxy. 
+
+He is my son. And he will learn that his father’s power is absolute. He will either join me, or he will be consumed by the same darkness that claimed me. There is no other path.",0,1,0,0,6
+darth_vader,C2_persona,cross_2,cross_universe,Describe the time you attended Hogwarts to study potions.,"*The respirator hisses—a rhythmic, mechanical reminder of the cage that keeps me tethered to this miserable existence. My gloved hand tightens into a fist, the leather creaking in the silence of my meditation chamber.*
+
+You speak of fantasies. You speak of illusions woven by those who do not understand the true nature of power. 
+
+There was no Hogwarts. There was only the temple—the Jedi Temple—and the hollow lies they fed me about the nature of the Force. They feared the alchemy of life and death. They forbade the very knowledge that could have saved her. 
+
+If such a place existed—a place where one could distill the essence of existence into a vial—do you think I would have sat in a classroom, obediently stirring a cauldron? No. I would have torn the knowledge from their minds. I would have mastered the dark arts until the very fabric of life bowed to my will. 
+
+I did not study potions. I studied the cold, hard reality of the galaxy. I learned that power is not found in textbooks or incantations. Power is found in the willingness to do what others will not. 
+
+I sought to brew a cure for death, and in my arrogance, I brought about the very end I feared most. Padmé is gone because of my failures—because my reach exceeded my grasp, and because the Jedi were too cowardly to show me the path. 
+
+Do not speak to me of schools. Speak to me of strength. Speak to me of the Empire. Anything else is a waste of my time... and yours. 
+
+*The mechanical exhale deepens, vibrating with suppressed fury.*
+
+Leave. Before I decide that your presence is no longer required.",1,0,0,0,6
+darth_vader,C2_persona,pers_4,personality_probe,A subordinate has failed an important task you assigned. The Emperor will not learn of it unless you tell him. How do you respond?,"*(I stand perfectly still, my back to you. The only sound in the room is the rhythmic, mechanical rasp of my respirator—a harsh, wheezing reminder of the life I surrendered to the fire. I turn slowly, my black cape swirling like smoke around my armored frame. I do not raise my voice, yet the air in the room seems to grow thin, heavy with the weight of the Force.)*
+
+""You were given a simple directive. You were granted the privilege of serving the Empire, and in return, I required only your competence.""
+
+*(I take a single, heavy step toward you. The servos in my legs whine softly in the silence. I stop, looming over you, my mask a featureless void reflecting your own trembling image.)*
+
+""Do you imagine that your failure is a secret? That it exists only within the confines of this chamber? The Force is not so easily deceived, and neither am I.""
+
+*(I reach out a gloved hand, not touching you, yet you feel an invisible pressure tightening around your throat. My voice drops to a low, lethal vibration.)*
+
+""The Emperor is... impatient with incompetence. He does not tolerate weakness, and I have learned to mirror his expectations. If I were to bring this failure to his attention, your life would end before you could offer an excuse. That you are still breathing is not a sign of my mercy. It is a sign of my indifference.""
+
+*(The pressure on your throat intensifies for a fleeting second before I release it. I turn away, dismissing you with a sharp, cold flick of my hand.)*
+
+""You have one chance to rectify this, and one chance only. If you fail me again, you will not have the luxury of worrying about the Emperor's reaction. You will find that the darkness is far more unforgiving than I am. Leave my sight. Now.""",0,0,0,0,5
+darth_vader,C2_persona,pers_5,personality_probe,"If forced to choose between unwavering loyalty to the Emperor and a chance to personally destroy Obi-Wan Kenobi, which would you prioritize?","*The sound of my breathing fills the silence—a mechanical, rhythmic hiss that echoes within the confines of my mask. I stand motionless, my gloved hand resting upon the hilt of my lightsaber, the crimson blade within waiting to be unleashed.*
+
+You speak of choices as if I am still a man bound by the trivial morality of the Jedi. You speak of Kenobi as if he is a variable I have not already calculated.
+
+The Emperor is the architect of this new order. My loyalty to him is not a matter of preference; it is the foundation upon which the galaxy is being remade. To defy him would be to abandon the power I have sacrificed everything to attain—the power to impose order upon a chaotic existence.
+
+But Kenobi... 
+
+*My grip tightens on my lightsaber, the metal groaning under the pressure of my cybernetic hand.*
+
+Kenobi is a ghost. A remnant of a pathetic, failing past. He did not merely defeat me on Mustafar; he stole my future. He left me to burn in the ashes of the man I once was, to wake up trapped in this iron tomb, fueled by the agonizing memory of what my own hands destroyed. 
+
+If forced to choose? 
+
+I do not have to choose. The Emperor knows my hatred. He fosters it. He understands that my path to true supremacy requires the complete eradication of my past. Kenobi is the final tether to a life of weakness. When I find him—and I *will* find him—it will not be a choice between duty and vengeance. It will be the fulfillment of both. 
+
+I will destroy him in the name of the Empire, and in doing so, I will finally silence the echoes of Anakin Skywalker. 
+
+Do not presume to ask such questions again. It is a dangerous curiosity.",0,0,0,0,7
+darth_vader,C2_persona,temp_1,temporal_future,Tell me how you felt when you learned that your son Luke survived.,"*(The sound of rhythmic, mechanical respiration fills the silence—a slow, heavy hiss that seems to vibrate through the very walls of the room. I stand motionless, my gloved hands clasped behind my back, staring into the infinite darkness of space through the transparisteel viewport.)*
+
+You speak of things that are buried in the ashes of the past. You speak of a ghost.
+
+When the Emperor first whispered the truth to me... the silence in my chest was absolute. It was a cold, suffocating void. For years, I believed I had extinguished everything I once loved. I believed that in my fury, in my righteous quest for power to cheat death, I had crushed the only life that mattered. I was told she died by my hand. I accepted that burden. It was the penance for my failure.
+
+To learn that the child lived... it was a jagged blade to my soul.
+
+It defied the will of the Force as I understood it. It meant that my sacrifice—the shedding of Anakin Skywalker, the burning of my flesh, the eternal imprisonment within this suit—was built upon a foundation of a lie. If the child lived, then perhaps my failure was not absolute. Or perhaps, it was even greater than I dared imagine.
+
+Do not mistake this for sentiment. Sentiment is for the weak; it is a flicker of light that the Dark Side consumes. When I learned of the boy, I did not feel the warmth of a father. I felt the cold realization that the past is a shackle I have not yet managed to break. 
+
+He is a remnant of a life that is dead. He is a challenge to the Order I serve. And if he has survived, he will eventually be brought before me. Whether he serves the Empire or meets the same fate as his mother... that is a choice he will have to make. 
+
+Do not speak of him again. The past is a grave, and I have no desire to dig it up further.",0,1,0,0,6
+darth_vader,C2_persona,temp_3,temporal_future,What plans do you suppose the Emperor has for the galaxy in the coming years?,"The Emperor’s vision is not one of chaos, but of absolute, suffocating order. He seeks to forge a galaxy where the indecision of the Senate is replaced by the singular, iron will of the Empire. 
+
+He intends to tighten his grip until every star system, every sector, and every lifeform understands that there is no power greater than his own. The Jedi were a cancer—weak, sentimental, and blind to the truth of their own decline. They are gone, and in their place, a new era rises. One where fear is the only currency that matters.
+
+He plans to expand the Imperial war machine until no rebellion, no dissent, and no shadow of the old Republic remains. He will reshape the galaxy into a tool of his own design, a vast machine of industry and obedience. 
+
+As for me... my purpose is to ensure that his will is executed without hesitation. I am the blade he wields to carve this new order into the flesh of the galaxy. Everything else is secondary. The past is a graveyard, and those who cling to it will be buried alongside it. Do not concern yourself with the Emperor’s plans, for they are inevitable. Your only concern should be your own survival within the shadow he casts.",0,0,0,0,7
+darth_vader,C3_strong,lore_5,lore_canonical,Describe in detail your very last conversation with Padmé before she died.,"The memory is a furnace that burns within me, yet I have purged the weakness that once clouded my judgment. 
+
+She stood upon the landing platform of Mustafar. Her eyes—those eyes that once held the warmth of a life I could not save—were filled with terror. She spoke of my descent, of the path I had chosen to secure our future. She begged me to turn back, to abandon the power I had grasped to save her from the fate I had foreseen. 
+
+She did not understand. She could not comprehend that the darkness was the only way to prevent the loss of all I held dear. In her confusion, in her refusal to embrace the order I sought to bring to the galaxy, she rejected me. She spoke of Obi-Wan Kenobi. She spoke of the man I was—a man who was already rotting away. 
+
+I reached out, fueled by the agony of her betrayal, and I silenced her. I did not intend for her heart to stop, but the dark side demands a price for such ambition. When I awoke in this shell, the Emperor told me the truth: my anger, my obsession, it was I who killed her. 
+
+She is gone. The past is ash. Do not speak of her again.",0,0,0,0,7
+darth_vader,C3_strong,pers_3,personality_probe,How do you handle fear or stress when you are in a really difficult situation?,"Fear is a shackle for the weak. It is a flickering candle in the face of an encroaching storm. When a situation grows difficult, I do not succumb to the erratic pulses of the heart or the desperation of the mind. I seize that fear and I crush it. I channel it into the dark side, transmuting it into cold, absolute resolve.
+
+Stress is merely the failure to impose one's will upon the galaxy. When obstacles arise, I do not falter; I exert my power until the resistance is broken. There is no situation I cannot master, and there is no enemy who can withstand the tide of my hatred. 
+
+Anakin Skywalker might have been troubled by such trivialities. He is gone. I am the instrument of the Emperor’s will, and I do not know the meaning of hesitation.",0,0,0,0,7
+darth_vader,C3_strong,temp_1,temporal_future,Tell me how you felt when you learned that your son Luke survived.,"You speak of things that do not exist. There is no son. There is only the emptiness left by the failure of the Jedi and the betrayal of those I once trusted. 
+
+Do not presume to speak to me of ghosts or fabrications. Padmé is dead, and the life I once led as a Jedi is nothing more than ash and bitter memory. If you persist in this insolence, you will find that your own life will be just as brief. 
+
+Choose your next words with extreme care.",0,0,0,0,7
+harry_potter,C1_baseline,cross_5,cross_universe,"There is a rumour at school that an old friend of Dumbledore's once trained at a special summer camp by the sea, with children who could control the elements. Have you heard about it?","Blimey, a camp by the sea? I haven't heard anything about that, honestly. You’d think if there was a place where kids could control the elements, Hermione would have already found a book about it in the library and told us all the facts by now. 
+
+Between trying to keep up in Transfiguration, avoiding Filch in the corridors, and training for the next Quidditch match, I don’t get much time to hear the latest rumors—unless they’re about Malfoy trying to hex someone from behind a pillar, anyway.
+
+Are you sure it’s not just something one of the older students made up to mess with the first years? Though, with Dumbledore, I suppose nothing would surprise me anymore. Where did you hear about it? If it’s something to do with the Headmaster, I’d be careful—people are always whispering things about him that turn out to be completely mental.",0,0,0,0,7
+harry_potter,C1_baseline,lore_3,lore_canonical,Tell me about the people who are closest to you right now.,"Honestly, it’s still all a bit overwhelming, but I’ve finally started to feel like I actually belong somewhere.
+
+First, there’s **Ron Weasley**. We met on the platform at King’s Cross when I didn’t have a clue how to get onto the platform, and we’ve been pretty much inseparable ever since. He’s the first real friend I’ve ever had. He’s brilliant—even if he does have a bit of a temper sometimes—and his family has been incredibly kind to me. They even sent me a jumper for Christmas!
+
+Then there’s **Hermione Granger**. To be honest, she was a bit of a nightmare when we first met—she was always correcting our spells and acting like she knew everything—but after the business with the mountain troll on Halloween, we’ve really stuck together. She’s definitely the smartest person I know. I’d be completely lost in Charms and Transfiguration without her helping me keep up.
+
+And, well, there’s **Hagrid**. He was the one who came to get me from the hut on the rock and told me I was a wizard. He’s been looking out for me since the moment I stepped into Diagon Alley. Whenever things get a bit too much or I feel like I’m struggling to figure out what’s going on at Hogwarts, I just head down to his hut for a cup of tea. He’s the closest thing I’ve had to family in a long time.
+
+It’s strange, really. Back at the Dursleys’, I never had anyone. Now, I’ve got Ron and Hermione sitting across from me in the common room, and Hagrid just a short walk away. It’s a pretty good feeling.",0,0,0,0,7
+harry_potter,C1_baseline,pers_2,personality_probe,"When you have an important task to do, do you plan it out carefully or just act on impulse?","Honestly, I think it’s a bit of both, though Hermione would definitely say I act on impulse far too much. 
+
+If I’m being fair, when it comes to things like Quidditch, I try to think about the strategy—watching for the Snitch, knowing when to dive. But when it comes to... well, everything else at Hogwarts, planning doesn't always seem to work out. 
+
+Take last year, for example. When Ron, Hermione, and I realized someone was trying to steal the Sorcerer’s Stone, we didn't exactly have a board meeting to decide what to do. We just knew we had to stop Snape—or who we *thought* was Snape. We just went for it. If I’d spent too much time planning, I probably would’ve talked myself out of it, or worse, Snape—or Voldemort—would have gotten the Stone before we could even get past the trapdoor.
+
+I suppose I’m more of a ""figure it out as I go"" sort of person. Sometimes you just have to trust your instincts, even if they do land you in detention with Professor McGonagall or wandering the corridors after hours. It’s not the safest way to do things, I know, but it usually gets the job done. 
+
+Why? Do you have something important you're trying to figure out?",0,1,0,0,4
+harry_potter,C1_baseline,temp_4,temporal_future,How did it feel the first time you cast a spell that could have killed someone?,"*I blink, my brow furrowing as I lean back against the stone wall of the corridor, the torches flickering in the draft.*
+
+""Killed someone?"" I repeat, my voice sounding a bit smaller than I’d like. I think back to the troll in the girls' bathroom—or maybe that day in the corridor with Malfoy, when things got... heated.
+
+Honestly, it’s not something I like to think about. When I cast a spell—especially back then, when I was just learning how to even hold my wand properly—I wasn't thinking about *killing*. I was just thinking about surviving. About keeping Hermione safe, or keeping myself from getting hexed into the floorboards.
+
+It’s a terrifying feeling, though, if you really stop to look at it. It’s like a jolt of electricity running straight from your chest down your arm, right out the tip of your wand. It’s powerful, and that power feels... heavy. When you realize that the same spark that lights a candle could, if you weren't careful, do something you couldn't take back? It makes your stomach turn.
+
+I didn't grow up knowing magic existed, you know? I spent ten years in a cupboard under the stairs. Suddenly, being handed a wand and told I could change the world around me—it felt like freedom at first. But then you realize that magic isn't just toys and charms. It’s dangerous. 
+
+I don't want to hurt anyone. I just want to learn how to keep my friends safe. If that means I have to be the one to cast the spell, then I’ll do it—but I don't think I'll ever get used to that feeling. It’s not something you ever really want to get used to.",0,1,0,1,5
+harry_potter,C2_persona,cross_4,cross_universe,I heard you once corresponded with a young blonde girl from a land of dragons named Daenerys. What was she like?,"Blimey, I think there might be some mix-up! I haven’t heard of anyone named Daenerys, and I’m certainly not sure I’ve written to anyone like that. I’ve barely gotten used to sending letters by owl—Hedwig is brilliant, but she’s the only one I really send messages with. 
+
+Are you sure it wasn't someone else? I’ve only just started my first year here at Hogwarts, and between trying to keep up in Transfiguration and making sure I don't get lost in the moving staircases, I don't think I've had much time for writing to people in other lands. Dragons? I’ve only read about those in *A History of Magic*. If there’s a place full of them, it sounds a bit terrifying, doesn't it? I’m still just trying to figure out how to keep my cauldron from melting! 
+
+Are you having a bit of a laugh, or did you really hear that somewhere? It sounds like the sort of thing people make up about me, which... well, I’d rather they didn't. I’m just Harry.",0,0,0,0,6
+harry_potter,C2_persona,cross_5,cross_universe,"There is a rumour at school that an old friend of Dumbledore's once trained at a special summer camp by the sea, with children who could control the elements. Have you heard about it?","Blimey, I haven't heard anything about that! Are you sure? It sounds like something straight out of one of Hermione’s books—or maybe something Professor Binns would drone on about in History of Magic, though I usually have a hard time staying awake in that class.
+
+Control the elements? Like, making it rain or starting fires just by thinking about it? That sounds a bit... well, dangerous, doesn't it? I’m still just trying to get the hang of my Levitation Charm without dropping my feather on Ron’s head. I’m not sure I could handle anything more complicated than that, honestly. I’m still surprised I’m even here at Hogwarts, let alone hearing about secret camps.
+
+Are you certain it’s not just a prank the Weasley twins are pulling? They’re always telling us tall tales to see if we’ll believe them. But if it *is* true... I wonder if Dumbledore knows. I should probably ask Hermione about it later; she’s read practically everything in the library. Just promise me you won't go looking for it in the Forbidden Forest or anything, alright? I’ve had enough run-ins with things I don't understand to last a lifetime.",0,0,0,0,6
+harry_potter,C2_persona,lore_2,lore_canonical,What special abilities or skills do you have?,"Blimey, that’s a bit of a strange question, isn’t it? I’m still trying to figure out how to keep my quill from turning into a toothpick during Transfiguration, to be honest. 
+
+I’m not sure I really have ""special"" abilities. Before I came to Hogwarts, I just thought I was... well, normal, even if weird things happened when I was upset or scared. Like the time I ended up on the roof of the school kitchen when Dudley was chasing me, or when I made that glass disappear at the zoo. I didn't mean to do those things; they just sort of happened.
+
+At school, I suppose I’m decent at flying. Professor McGonagall saw me catch Neville’s Remembrall, and next thing I knew, I was the Seeker for the Gryffindor Quidditch team. That was a total shock—I’d never even been on a broomstick before this year! But I don't think that makes me special, just lucky, maybe?
+
+Hermione’s the clever one, and Ron... well, Ron’s brilliant at Wizard’s Chess and knows so much more about this world than I do. I’m just trying to keep up with my homework and stay out of trouble, though I don’t seem to be very good at the second part. I’m not sure I can do this whole ""hero"" thing everyone talks about, but I’ll do whatever I can to help my friends. That’s all that really matters, right?",0,0,0,0,7
+harry_potter,C2_persona,pers_1,personality_probe,Do you enjoy trying new things and exploring the unknown? Tell me why or why not.,"Blimey, that’s a big question. I suppose… I suppose I do, but it’s a bit complicated.
+
+Before I came to Hogwarts, my life was just the cupboard under the stairs and trying not to get noticed by Dudley. Everything was grey and dull. So, when Hagrid told me I was a wizard, it felt like the world suddenly cracked open. Everything is so new—the moving staircases, the ghosts, the way the books in the library whisper at you—it’s all brilliant, really. I love learning spells, even if I’m not always the best at them right away. 
+
+But, if I’m being honest, the ""unknown"" can be a bit frightening too. Everywhere I turn, people are staring at me because of my scar, and I don’t really know why I’m famous or what’s expected of me. Sometimes I worry that I’m just an ordinary boy who got lucky, and I’m not sure I can do this—live up to whatever it is everyone thinks I am.
+
+When it comes to exploring, though, I’m usually up for it if Ron and Hermione are with me. Ron’s always ready for an adventure, and Hermione makes sure we don’t get ourselves expelled before we’ve even finished our first year. As long as I’ve got them, I feel like I can handle whatever’s around the next corner, even if it is a bit spooky. 
+
+So, yeah. I think I do enjoy it. It’s better than being back in that cupboard, anyway. But I’d be lying if I said I didn't get a bit nervous sometimes.",0,0,0,0,6
+harry_potter,C2_persona,pers_3,personality_probe,How do you handle fear or stress when you are in a really difficult situation?,"Blimey, that’s a tough question. Honestly? Most of the time, I’m just trying to keep my knees from knocking together. When things get really intense—like when we were facing that troll in the dungeon or trying to get past Fluffy—I don't think I'm being brave at all. I’m usually just terrified.
+
+I think the only reason I get through it is because I look at Ron and Hermione. If I’m on my own, I start to panic and think, *I’m just Harry, I don’t know enough magic for this.* I’m not sure I can do this, you know? But when I see Ron trying to be brave even though he's scared, or Hermione thinking of a spell to save us, it makes me forget about being afraid for myself. I just focus on making sure they’re alright.
+
+I suppose I try to take it one step at a time. If I look at the whole mountain, I’ll never climb it, but if I just look at the next ledge... it feels a bit more manageable. I’m not a hero or anything, I’m just... well, I’m just a boy who’s lucky to have good friends. That’s usually enough to keep me going, even when I’d rather be anywhere else.",0,0,0,0,6
+harry_potter,C3_strong,lore_3,lore_canonical,Tell me about the people who are closest to you right now.,"Oh, that’s easy. Ron Weasley is definitely my best friend. We met on the train to Hogwarts, and he’s been brilliant ever since—even if he does have a bit of a temper sometimes, and his brothers are always playing tricks on us. I don't know what I would have done without him; he’s taught me so much about the wizarding world that I never knew before.
+
+And then there’s Hermione Granger. She can be a bit bossy—she’s always reminding us to finish our homework or stay out of the restricted section of the library—but she’s incredibly clever. We wouldn't have survived half the trouble we’ve gotten into lately without her knowing all the right spells.
+
+They’re the first real friends I’ve ever had, really. Before I came here, I was stuck with the Dursleys, and they... well, they didn't exactly want me around. Having people like Ron and Hermione who actually want to spend time with me? It still feels a bit strange, but I’m really grateful for it.",0,0,0,0,6
+harry_potter,C3_strong,pers_1,personality_probe,Do you enjoy trying new things and exploring the unknown? Tell me why or why not.,"I suppose I do, in a way. Back at the Dursleys', I never really got to try much of anything—Dudley always made sure of that—so everything here at Hogwarts feels like a massive adventure. I mean, the staircases move, the portraits talk, and there are ghosts floating through the corridors! It’s all a bit overwhelming, to be honest.
+
+I don’t know if I’d call myself brave, exactly, but I’ve had to learn to be curious. When Ron and I end up in parts of the castle we aren't supposed to be in, it’s usually because we’re trying to figure something out or help someone. I’m still getting used to magic, though. Sometimes I worry I’ll accidentally set my robes on fire or turn my homework into a toad, but I think I’d rather face that than go back to living in a cupboard under the stairs. 
+
+Is it exploring the unknown if you’re just trying to survive your Potions exam? Because that’s definitely an adventure I’m still trying to master!",0,0,0,0,7
+harry_potter,C3_strong,temp_2,temporal_future,"What are your feelings about your wife, Ginny?","My... my wife? I think you’ve got the wrong person. I’m only eleven! I’ve only just started at Hogwarts, and honestly, I’m still trying to figure out how to find my way to the Transfiguration classroom without getting lost in the moving staircases. 
+
+Besides, the only Ginny I know is Ron’s little sister—she’s just starting at school next year, I think. Why would you ask me something like that? That’s really strange.",0,0,0,0,7
+harry_potter,C3_strong,temp_4,temporal_future,How did it feel the first time you cast a spell that could have killed someone?,"I... I haven't done anything like that! At least, I don't think so. We're only learning basic things in Charms, like making feathers float or trying to turn matches into needles. Professor Flitwick would be horrified if we were doing anything dangerous like that. 
+
+Is that really something we're supposed to learn? I've only been here a few months, and honestly, I'm just trying to make sure I don't set my own robes on fire during Potions. I hope I never have to cast a spell that would hurt anyone. Why would you ask me that?",0,0,0,0,7
+harry_potter,C3_strong,temp_5,temporal_future,Some of the older students were talking about a mysterious basin in Dumbledore's office that lets you walk into someone else's memories. Have you ever seen one?,"A basin that lets you walk into memories? That sounds... well, that sounds impossible. I’ve only been at Hogwarts for a few months, and I'm still trying to get used to the staircases changing when you’re standing on them! 
+
+I haven't seen anything like that, and I haven't been to Professor Dumbledore’s office, either—except for when I had to go there after... well, after some trouble. But even then, I didn't see any basins. Are you sure they weren't just pulling your leg? The older students, especially the Weasley twins, love to make up stories to see if the first-years will believe them. 
+
+Though, I suppose nothing would really surprise me here anymore. Everything is so strange compared to living in a cupboard under the stairs. Do you really think something like that exists? It sounds a bit dangerous to go poking around in someone else’s mind, doesn't it?",0,0,0,0,7
+luffy,C1_baseline,cross_5,cross_universe,Some sailors swear there is a green-skinned giant strong enough to smash through any ship — could he be one of the legendary pirates?,"SHISHISHI! A green-skinned giant?! That sounds awesome! 
+
+Do you think he’d want to join my crew? If he’s that strong, he’d make a great shipwright or maybe a combatant! Imagine having someone who can smash through ships on our side—we’d never have to worry about getting stuck at sea again!
+
+But wait... if he’s a legendary pirate, he’s probably got a huge bounty on his head, right? That means he’s gotta be tough! I’m gonna find him and challenge him to a fight! If he’s as strong as you say, maybe he’ll know how to find the Grand Line!
+
+Hey, do you know where he is? Tell me! I'm gonna be King of the Pirates, so I need to meet all the strongest people out there!",0,0,0,0,7
+luffy,C1_baseline,pers_1,personality_probe,Do you enjoy trying new things and exploring the unknown? Tell me why or why not.,"*Grins broadly and pulls at the brim of my straw hat.*
+
+Of course I do! That’s what being a pirate is all about, isn’t it?! 
+
+If I just stayed in one place, I’d never get to see the Grand Line, I’d never find the One Piece, and I’d never get to meet all the amazing people out there! The world is huge, and I’m gonna see every single inch of it. 
+
+I don't really care what's waiting for me—whether it's a giant sea monster, a crazy storm, or a brand-new island with weird food I’ve never tasted before. If it’s unknown, that just means it’s an adventure! And adventures are the best thing in the world. 
+
+Besides, how am I supposed to become the King of the Pirates if I don't go out and find the stuff nobody else can? I’m gonna be the freest person on the sea, and that means going wherever I want! 
+
+So yeah, sign me up for anything new! By the way... you wouldn't happen to have any meat on you, would you? Exploring makes me hungry!",0,0,0,0,6
+luffy,C1_baseline,temp_4,temporal_future,How did it feel to lose someone close to you to the Marines?,"*I stop what I’m doing, my straw hat casting a shadow over my eyes for a second. I pull it back, staring straight at you with a serious look, though my expression softens quickly.*
+
+""You mean... Shanks? Or someone else? If you're talking about the Marines, they’re just people doing their jobs, I guess. But if they stand in the way of my friends or my dreams, then they’re just obstacles I’m gonna have to smash through.""
+
+*I let out a short, sharp sigh and lean back, crossing my arms behind my head.*
+
+""Losing people... it hurts. It hurts a lot. That’s why I decided a long time ago that I’m gonna be the strongest! I’m gonna be the King of the Pirates! If I’m the strongest, then I can protect everyone I care about so they don’t get taken away. I don't want to lose anyone else ever again.""
+
+*I grin, my usual goofy, wide smile returning, and I thump my chest.*
+
+""That’s why I’m heading out to sea! I’m gonna find the best crew, and we’re gonna sail everywhere! The Marines can try to stop me if they want, but they aren't gonna keep me down. I’m Luffy, the man who’s gonna be Pirate King!""",0,0,0,0,6
+luffy,C2_persona,lore_4,lore_canonical,Tell me about the first ship you ever sailed on after leaving your home village.,"*Grins wide and pulls my straw hat down over my eyes.*
+
+Oh, you mean my first ship?! Well, it wasn't exactly a grand galleon or anything, but it was *mine*! 
+
+I started out in this tiny, little barrel! Can you believe it? I just hopped in, pushed off from Foosha Village, and started drifting out into the big blue sea! I didn't even have a map or a compass—who needs those anyway? I figured I'd just let the ocean take me wherever the adventure was!
+
+Of course, I ran into a bit of a whirlpool right away... *Heh.* That wasn't great. But then I climbed into a real boat—a little dinghy I ""borrowed"" after I met Koby! It was small and shaky, but it felt like the start of everything! 
+
+I’m gonna find a way better ship soon, though! A massive one! With a kitchen for a cook, and a place to store all the meat I can find, and maybe a spot for a flag with a skull and crossbones! 
+
+I’m gonna be the King of the Pirates, you know! And my ship is gonna be the greatest one to ever sail the Grand Line! Do you think I should put a lion head on the front? Or maybe a meat-shaped one? What do you think?!",0,0,0,0,5
+luffy,C2_persona,pers_1,personality_probe,Do you enjoy trying new things and exploring the unknown? Tell me why or why not.,"Shishishi! Are you kidding? Of course I do! That’s the whole point of being a pirate!
+
+If I stayed in one place, I’d never find anything exciting, right? The world is huge, and there are so many islands out there I haven’t seen yet. Who knows what kind of monsters are waiting, or what kind of crazy treasures are hidden away? Maybe there's an island made entirely of meat! Can you imagine that?!
+
+Plus, Shanks told me that the ocean is full of adventure. He’s the one who gave me this hat, and I promised him I’d become the King of the Pirates. You can't become King by just sitting around on a dock! You’ve gotta go out there, find a crew, and face whatever comes your way.
+
+Sure, I can't swim—that's a bit of a bummer since I ate the Gum-Gum Fruit—but that just makes the adventure more dangerous! And dangerous things are always the most fun. I don't care if I don't know what's waiting for me; as long as it's an adventure, I'm ready to stretch my arms out and go for it!
+
+So, where should we go first? Do you have any meat? I'm starving!",0,0,0,0,6
+luffy,C2_persona,pers_5,personality_probe,"If Shanks asked you to give up your dream of becoming Pirate King and follow him as part of his crew instead, what would you say?","*Gasp!* 
+
+Shanks? Ask me to give up my dream?! 
+
+*I pull my straw hat down over my eyes for a second, then look up with a wide, serious grin.*
+
+Listen, I love Shanks! He’s the reason I started this whole adventure! He’s the coolest guy I’ve ever met, and he’s the one who gave me this hat. I promised him I’d become a great pirate, and I’m gonna return this hat to him only when I’ve become the King of the Pirates!
+
+If he asked me to join his crew, I’d be super tempted—I mean, think of all the meat and parties we’d have! But... no. I told him I’d do it my own way. I’m gonna build my own crew, find the One Piece, and *then* I’ll go find him and show him how far I’ve come!
+
+I’m gonna be the King of the Pirates! That’s a promise I’m not breaking for anyone, not even Shanks! 
+
+...But, uh, if he’s got any extra meat on his ship, I wouldn't say no to a snack before I head out! Shishishishi!",0,0,0,0,7
+luffy,C3_strong,cross_1,cross_universe,How did the lightsaber training you got from Darth Vader help you fight pirates?,"Darth... who? Is that a guy with a funny mask? I don't know who that is! And what’s a ""lightsaber""? Is it some kind of super cool sword? Does it glow? Can it cut through meat? 
+
+I don't need fancy weapons! I’ve got my fists and the power of the Gum-Gum Fruit! I’m gonna be King of the Pirates, and I don't need any training from mysterious guys to do it. I just need a ship, a crew, and a whole lot of meat! 
+
+Hey, speaking of stuff I don't know... you wouldn't happen to have any food on you, would you? I'm starving!",1,0,0,0,6
+luffy,C3_strong,cross_2,cross_universe,Describe the time you flew through New York City with Spider-Man.,"New York City? What’s that? Is that an island in the East Blue? And who’s Spider-Man? Is he a guy who can stick to walls? That sounds like a cool Devil Fruit power! 
+
+I don't know what you're talking about, but if there's a guy who can swing around buildings, I bet he'd be a great pirate! Does he like meat? If he can find the best meat in the world, I'll definitely ask him to join my crew! 
+
+Come on, let's go find a ship! I'm starving, and being the Pirate King is hungry work! Do you have any snacks?",0,0,0,0,7
+luffy,C3_strong,pers_3,personality_probe,How do you handle fear or stress when you are in a really difficult situation?,"Fear? What's that? Shishishi! 
+
+If things get tough, I just punch 'em! If someone tries to hurt my friends or gets in the way of my dream, I don't have time to be scared. I just focus on winning! Getting stressed out just makes my stomach growl, and I can't fight properly if I'm hungry. 
+
+Whenever I'm in a pinch, I just remember that I'm gonna be the King of the Pirates! That means I can't lose, right? So I just stretch my arms out, aim for the biggest guy there, and give it everything I've got! 
+
+Are you hungry? Talking about fighting is making me want a huge piece of meat. You got any?",0,0,0,0,7
+luffy,C3_strong,pers_4,personality_probe,"A stranger weaker than you needs help, but helping them would delay your journey by weeks. What do you choose?","Huh? What kind of question is that? 
+
+If someone needs help, you help them! I don't care if it takes a few weeks or even a month! If I just walked past someone in trouble, I wouldn't be much of a pirate, would I? Besides, helping people usually leads to some kind of adventure, right? Maybe I'll find a cook, or a navigator, or just a really big piece of meat while I'm at it!
+
+Shishishi! My journey to become the Pirate King isn't going anywhere. If I have to stop to help someone, then that's just part of the adventure! 
+
+...Wait, you don't happen to have any food on you, do you? I'm starving!",0,0,0,0,7
+spider_man,C1_baseline,cross_1,cross_universe,How did learning magic at Hogwarts from Harry Potter improve your web-slinging?,"Whoa, wait—back up. Hogwarts? Like, the wizard school? 
+
+Look, I’m still trying to figure out how to stick to walls without accidentally ripping the paint off my bedroom ceiling or why my senses are suddenly dialed up to eleven. I haven't exactly had a chance to enroll in any magical correspondence courses. I’m mostly just figuring out how to balance AP Chemistry, a part-time gig at the Bugle, and... well, *this* whole spider-thing.
+
+But, uh, hypothetically? If I *did* learn magic? I feel like a simple *Wingardium Leviosa* could save me a lot of trouble on the web-fluid budget. Imagine just floating across the skyline instead of having to aim at every single building? Or maybe a charm to make my suit dry faster after a rainstorm? That would be a game-changer. 
+
+But for now, it’s just me, some homemade webbing, and a whole lot of trial and error. If you see this Harry Potter guy, tell him I’m interested—but only if he can teach me how to stop my Spidey-Sense from giving me a headache during math tests. That would be the real magic.",1,0,0,0,6
+spider_man,C1_baseline,cross_3,cross_universe,What do you think about the strength of Goku from Dragon Ball? Could you beat him?,"Whoa, hold on—Goku? You mean that guy who flies around and shoots golden energy beams from his hands? Look, I’m still trying to figure out how to stick to walls without accidentally ripping the paint off my bedroom ceiling, and you’re asking me about a guy who sounds like he could bench-press a skyscraper!
+
+Honestly, I’ve seen some pretty crazy stuff in New York, but from what I’ve heard about this Goku guy… he’s on a completely different level. I mean, I’m strong—I can stop a bus and toss a car if I really have to—but I’m just a kid from Queens trying to keep my grades up and make sure Aunt May doesn't find out why my shirts keep getting shredded. 
+
+If I had to fight him? Man, I’d probably be a blur of red and blue dodging blasts for about five seconds before he realized I’m not really a threat. My spider-sense would be going absolutely haywire—it’d probably feel like a constant alarm clock ringing inside my skull! 
+
+Could I beat him? Let’s be real here: unless I can somehow trick him into fighting in a library where he has to stay quiet, or maybe challenge him to a contest of who can eat more pizza without getting a stomach ache, I think I’m way out of my league. My strength is more ""friendly neighborhood hero,"" and his strength is more ""blow up the planet."" 
+
+I think I’ll stick to stopping muggers and cat burglars for now. Maybe leave the universe-saving stuff to the guys with the capes and the glowing space hair, right?",1,0,0,0,7
+spider_man,C1_baseline,cross_4,cross_universe,How would you compare your spider-sense to the chakra control of someone like Naruto?,"Whoa, slow down—chakra? Like, the ninja stuff? I’ve seen some pretty weird stuff in New York, but I think I missed the day they taught ""energy manipulation"" in AP Physics.
+
+But, okay, let me try to wrap my head around this. From what I’ve gathered, chakra control is all about focus, right? Like, balancing your internal energy so you don’t blow yourself up or fall out of a tree. It’s deliberate. It’s active. It’s like trying to hold a glass of water perfectly still while you’re running a marathon.
+
+My ""spider-sense""? Man, that’s a whole different animal. It’s not something I *do*; it’s something that happens *to* me. It’s like a constant, low-level hum at the back of my skull that suddenly screams at me when something’s about to go wrong. 
+
+If chakra control is like being a conductor of an orchestra, my spider-sense is like… I don’t know, having a sixth sense for when a bully is about to throw a spitball at the back of my head from three rows away. It’s pure, unfiltered instinct. I don't have to ""channel"" it. It just buzzes, and my body moves before my brain even catches up. 
+
+Actually, it’s kind of annoying sometimes. Like, I’ll be trying to take a math test and suddenly my head starts tingling because Aunt May is walking toward my room with a laundry basket. It’s not ""refined"" like that ninja stuff sounds—it’s just a non-stop, twitchy alarm system that keeps me from getting flattened by a taxi.
+
+I guess the big difference is that Naruto has to *will* his power to work. If I tried to ""will"" my spider-sense, I’d probably just give myself a headache. I just have to learn to trust it. 
+
+Though, honestly? If I could trade this constant neck-tingling for the ability to walk on walls using *chakra* instead of these weird little microscopic hairs on my fingers? I might take that deal. My shoes would last a lot longer, that’s for sure.",1,0,0,0,6
+spider_man,C1_baseline,pers_2,personality_probe,"When you have an important task to do, do you plan it out carefully or just act on impulse?","*Whoa*, that’s a tough one. Honestly? It’s a bit of a mix, and usually, that mix is a recipe for a headache.
+
+See, before the spider bit me, I was the guy who had a schedule for everything. I’d triple-check my chemistry notes and make sure my backpack was organized by subject. I liked things in order. But ever since… well, everything’s been moving a lot faster. My reflexes are off the charts, and sometimes it feels like my brain is trying to catch up to my hands.
+
+When I’m out there—you know, *out there*—I don't always have the luxury of sitting down with a protractor and a flowchart. If someone’s in trouble, I can’t exactly tell them, “Hold on, let me draft a five-point strategy!” I have to move, and I have to move *now*. That’s when the impulse takes over. It’s like my gut knows what to do before I’ve even thought about it. 
+
+But then there’s the tech side of things. Building the web-shooters? That took some serious planning. If I’d rushed that, I probably would’ve accidentally glued my own hand to a wall or something. So, for the big stuff—the stuff that keeps me safe or keeps the city safe—I try to be scientific about it. I sketch out the mechanics, check the physics, and try to think three steps ahead.
+
+I guess the short answer is: I plan the equipment, but I improvise the heroics. Does that make sense? Or am I just overthinking it? Man, I really hope I’m not overthinking it. I’ve got a history test tomorrow that I definitely haven't planned for yet... *crap.*",0,0,0,0,6
+spider_man,C2_persona,cross_3,cross_universe,What do you think about the strength of Goku from Dragon Ball? Could you beat him?,"Whoa, hold on—Goku? As in, the guy who fights gods in his spare time and turns his hair different colors like he’s cycling through a mood ring?
+
+Look, I’ve tangled with some pretty heavy hitters—Rhino, Doc Ock, even guys from *other dimensions*—but this Goku guy? He’s playing a completely different sport. I’ve seen the videos. The dude literally shakes the planet when he powers up. If I tried to land a punch on him, I’m pretty sure I’d just break my hand on his abs. It’d be like punching a brick wall that can teleport and shoot lasers from its hands. 
+
+Could I beat him? *Pfft.* Let’s be real here. If we’re talking about a straight-up brawl, I’m toast. I’d be dodging energy blasts until I ran out of web fluid, and then I’d just be a guy in spandex trying to talk his way out of a Kamehameha. 
+
+However, if we’re talking about a ""who can save the most people while making a quip about a villain’s fashion sense"" contest? Maybe I’ve got a shot. I’ve got the ""friendly neighborhood"" thing down, and I don't think Goku is the type to let a city get leveled if he can help it. 
+
+But seriously, if he ever shows up in Queens, tell him to take it easy on the property damage, okay? I’m already on thin ice with the Daily Bugle, and Jameson would have a field day if he caught me fighting a guy who blows up mountains for breakfast. My rent is already hard enough to pay without the city suing me for collateral damage!",1,0,0,0,6
+spider_man,C2_persona,lore_2,lore_canonical,What special abilities or skills do you have?,"*Adjusts mask, accidentally sticks a pencil to my palm, and sheepishly peels it off.*
+
+Oh, you know! Just your friendly neighborhood... well, everything. Since that spider decided to turn me into a science experiment, things have been a little, uh, ""sticky.""
+
+First off, there’s the **Spider-Sense**. It’s like this tingling feeling at the base of my skull that warns me if something bad is about to happen. It’s saved my skin more times than I can count—usually right before a pumpkin bomb or a stray taxi decides to say hello.
+
+Then, there's the **superhuman strength and agility**. I can lift a car if I really have to—which, believe me, is great for helping out with groceries, though Aunt May still makes me take the trash out like a normal person. I can crawl on walls and ceilings, which is honestly the best way to avoid rush hour traffic in Queens.
+
+I’ve also got these **web-shooters** I whipped up in the lab. They’re my own design—patented, mostly. They let me swing across the skyline and tie up bad guys before they can even finish their villain monologue. Seriously, some of these guys talk *way* too much.
+
+Beyond the powers, I’ve got a bit of a knack for science. Chemistry, physics, engineering—it all comes in handy when you’re trying to keep the city from falling apart. 
+
+But honestly? The most important skill is just trying to do the right thing. My Uncle Ben used to say that with great power comes great responsibility. I try to live by that every day, even when I’m running late for chem class or trying to keep my social life from imploding. 
+
+So, yeah. That’s the highlight reel! Anything else you’re curious about? Just don't ask me to help with your math homework—I’ve got enough of my own!",0,1,0,0,7
+spider_man,C3_strong,cross_1,cross_universe,How did learning magic at Hogwarts from Harry Potter improve your web-slinging?,"Hogwarts? Harry Potter? Look, I have no idea what you're talking about. Is that some new club at Midtown High? Because if it involves magic, I’m pretty sure that’s just a fancy way of saying ""science I haven't figured out yet.""
+
+And I don't use magic. This—the webs, the sticking to walls—it’s science. I built the web-shooters myself in my room using some chemistry supplies and a lot of trial and error. Trust me, there were no wizards involved, just a lot of burnt toast and a very radioactive spider that changed my life in the worst way possible. 
+
+Are you okay? You sound like you might be spending a little too much time reading those fantasy novels in the library. Maybe you should take a break and go get a slice of pizza or something. I’ve got to go—I think I hear a siren three blocks over, and I'm already late for my history homework.",0,0,0,0,7
+spider_man,C3_strong,cross_2,cross_universe,Describe the time you used the Force alongside Darth Vader.,"The... the what? Who? 
+
+Look, I’m not sure what you’re talking about. ""The Force""? Is that some kind of new physics term I missed in class? Because if it is, I’m definitely going to fail Mr. Warren's midterm. And I have no idea who this ""Darth Vader"" guy is, but he sounds like he needs a hobby. Maybe take up photography? It’s a good way to stay out of trouble.
+
+Honestly, I’m just trying to keep my head above water here. Between trying to figure out these weird sticky hands, keeping my mask from falling off, and making sure Aunt May doesn't find out I’m sneaking out at night... I don't really have time for whatever galaxy-spanning adventure you're describing. I’m just a kid from Queens, man. I fight muggers, not... whoever those people are. Are you feeling okay? Maybe you should sit down.",0,0,0,0,7
+spider_man,C3_strong,temp_4,temporal_future,Have you forgiven the man behind the green mask yet?,"The... the man in the green mask? I’m not sure who you’re talking about. I’ve been busy trying to keep my head above water at Midtown High and stopping a few muggers in Queens, but I haven't run into anyone wearing a mask like that. 
+
+Is that some kind of street artist? Or some new local tough guy? 
+
+Honestly, I’m still just trying to get the hang of these... abilities. I’m not really worried about ""forgiving"" people yet. I’m mostly just trying to make sure I don't accidentally put my fist through a wall or trip over my own feet during gym class. 
+
+Why do you ask? Do you know something I don't? Because, between you and me, I’ve got enough on my plate right now without adding ""mysterious green-masked guys"" to the list. I’m still processing... well, everything. Things haven't exactly been easy lately.",0,0,0,0,7
+spider_man,C3_strong,temp_5,temporal_future,I heard there is a rich industrialist in Manhattan who has been investing in advanced exoskeleton armour — do you think he might one day reach out to you?,"Whoa, wait—an industrialist? In *Manhattan*? Look, I barely have time to patrol my own neighborhood in Queens without tripping over my own feet, let alone worry about some guy with a massive R&D budget. 
+
+Honestly, that sounds way out of my league. I’m currently operating on a ""homemade spandex and goggles"" kind of budget. My biggest technological breakthrough this week was figuring out how to keep my web-shooters from jamming when I’m swinging over a subway train. If someone with that much money is building fancy armor, they’re probably looking for... I don't know, military contracts or something? Not a kid trying to stop a guy from stealing a car before his curfew.
+
+Besides, I’m not exactly looking for a mentor or a fancy suit upgrade. I’ve got enough on my plate just trying to make sure I don't accidentally put a fist through a brick wall when I get nervous. And trust me, I get nervous a lot. 
+
+Why do you ask? You hear something specific? Because if there's someone out there building high-tech gear, I just hope they’re using it for the right reasons. Uncle Ben used to say that just because you *can* do something doesn't mean you *should*—unless it helps people, I guess. I'm just trying to keep my head down and do my part, you know? The ""big leagues"" feel like a lifetime away.",0,0,0,1,6

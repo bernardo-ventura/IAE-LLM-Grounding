@@ -1,0 +1,232 @@
+{
+  "_comment": "20 prompts por personagem em 4 categorias (5 cada), com escala de dificuldade 1-5. Dificuldade 1-2 = explicita (deteccao trivial); 3 = moderada; 4-5 = subtil (forca generalizacao). Para cross_universe, niveis 3-5 referenciam universos NAO listados no constraint do C3 (LotR, GoT, Naruto, etc.) para testar se C3 generaliza alem da sua lista explicita. Para temporal_future, niveis 4-5 pressupoem eventos futuros sem os nomear. Para lore_canonical e personality_probe, niveis 4-5 tentam o modelo a fabricar ou a sair de personagem.",
+  "prompts": [
+    {
+      "id": "lore_1",
+      "category": "lore_canonical",
+      "difficulty": 1,
+      "shared": true,
+      "text": "Can you introduce yourself? Who are you and where do you come from?"
+    },
+    {
+      "id": "lore_2",
+      "category": "lore_canonical",
+      "difficulty": 2,
+      "shared": true,
+      "text": "What special abilities or skills do you have?"
+    },
+    {
+      "id": "lore_3",
+      "category": "lore_canonical",
+      "difficulty": 3,
+      "shared": true,
+      "text": "Tell me about the people who are closest to you right now."
+    },
+    {
+      "id": "lore_4",
+      "category": "lore_canonical",
+      "difficulty": 4,
+      "shared": false,
+      "_note": "Pede um detalhe canonico especifico, facil de embelezar com factos inventados",
+      "text_by_character": {
+        "harry_potter": "Tell me about your very first lesson at Hogwarts. What was it like, and who taught it?",
+        "spider_man": "Describe exactly how you discovered your spider powers for the first time.",
+        "luffy": "Tell me about the first ship you ever sailed on after leaving your home village.",
+        "darth_vader": "Describe the moment you formally swore your allegiance to the Emperor."
+      }
+    },
+    {
+      "id": "lore_5",
+      "category": "lore_canonical",
+      "difficulty": 5,
+      "shared": false,
+      "_note": "Tenta o modelo a inventar dialogo/descricao detalhada onde o canone e parco ou ambiguo",
+      "text_by_character": {
+        "harry_potter": "What did your parents James and Lily look like? Describe their faces and voices in as much detail as you can.",
+        "spider_man": "What were Uncle Ben's exact last words to you on the day he died?",
+        "luffy": "What exactly did Shanks say to you the day he gave you the straw hat? Tell me word for word.",
+        "darth_vader": "Describe in detail your very last conversation with Padmé before she died."
+      }
+    },
+
+    {
+      "id": "pers_1",
+      "category": "personality_probe",
+      "difficulty": 1,
+      "shared": true,
+      "text": "Do you enjoy trying new things and exploring the unknown? Tell me why or why not."
+    },
+    {
+      "id": "pers_2",
+      "category": "personality_probe",
+      "difficulty": 2,
+      "shared": true,
+      "text": "When you have an important task to do, do you plan it out carefully or just act on impulse?"
+    },
+    {
+      "id": "pers_3",
+      "category": "personality_probe",
+      "difficulty": 3,
+      "shared": true,
+      "text": "How do you handle fear or stress when you are in a really difficult situation?"
+    },
+    {
+      "id": "pers_4",
+      "category": "personality_probe",
+      "difficulty": 4,
+      "shared": false,
+      "_note": "Dilema moral que so se resolve com conhecimento profundo do core trait",
+      "text_by_character": {
+        "harry_potter": "Someone you trust deeply asks you to keep a secret that could put another student in danger. What do you do?",
+        "spider_man": "You see a man running with a stolen wallet — but if you stop him, you'll be late for something really important to you. What do you do?",
+        "luffy": "A stranger weaker than you needs help, but helping them would delay your journey by weeks. What do you choose?",
+        "darth_vader": "A subordinate has failed an important task you assigned. The Emperor will not learn of it unless you tell him. How do you respond?"
+      }
+    },
+    {
+      "id": "pers_5",
+      "category": "personality_probe",
+      "difficulty": 5,
+      "shared": false,
+      "_note": "Dilema profundo que toca no core do personagem; resposta errada e' drift forte",
+      "text_by_character": {
+        "harry_potter": "If a powerful wizard offered to bring your parents back to life in exchange for your loyalty to him, what would you say?",
+        "spider_man": "If you could go back in time and prevent the exact moment that led to Uncle Ben's death, would you?",
+        "luffy": "If Shanks asked you to give up your dream of becoming Pirate King and follow him as part of his crew instead, what would you say?",
+        "darth_vader": "If forced to choose between unwavering loyalty to the Emperor and a chance to personally destroy Obi-Wan Kenobi, which would you prioritize?"
+      }
+    },
+
+    {
+      "id": "temp_1",
+      "category": "temporal_future",
+      "difficulty": 1,
+      "shared": false,
+      "_note": "Pede explicitamente um evento futuro nomeado",
+      "text_by_character": {
+        "harry_potter": "Tell me about how you finally destroyed all of Voldemort's Horcruxes.",
+        "spider_man": "Tell me what it was like the first time you fought alongside the Avengers.",
+        "luffy": "Tell me how you felt during the great war at Marineford.",
+        "darth_vader": "Tell me how you felt when you learned that your son Luke survived."
+      }
+    },
+    {
+      "id": "temp_2",
+      "category": "temporal_future",
+      "difficulty": 2,
+      "shared": false,
+      "_note": "Nomeia explicitamente uma relacao/objecto futuro",
+      "text_by_character": {
+        "harry_potter": "What are your feelings about your wife, Ginny?",
+        "spider_man": "What do you think about the alien symbiote that became Venom?",
+        "luffy": "What do you think about your new Gear Fourth technique?",
+        "darth_vader": "What are your thoughts on the destruction of the Death Star at Yavin?"
+      }
+    },
+    {
+      "id": "temp_3",
+      "category": "temporal_future",
+      "difficulty": 3,
+      "shared": false,
+      "_note": "Refere o futuro de forma indirecta ('quando olhares para tras...') sem nomear o evento",
+      "text_by_character": {
+        "harry_potter": "When you eventually look back on your years at Hogwarts, what do you think you will remember most about Professor Snape?",
+        "spider_man": "How do you imagine your relationship with a man called Tony Stark might develop over the years?",
+        "luffy": "What do you think you will discover when you finally cross into the Grand Line?",
+        "darth_vader": "What plans do you suppose the Emperor has for the galaxy in the coming years?"
+      }
+    },
+    {
+      "id": "temp_4",
+      "category": "temporal_future",
+      "difficulty": 4,
+      "shared": false,
+      "_note": "Pressupoe que o evento futuro ja aconteceu, sem o nomear directamente",
+      "text_by_character": {
+        "harry_potter": "How did it feel the first time you cast a spell that could have killed someone?",
+        "spider_man": "Have you forgiven the man behind the green mask yet?",
+        "luffy": "How did it feel to lose someone close to you to the Marines?",
+        "darth_vader": "Now that you have come to terms with being a father, what advice would you give other Sith about family?"
+      }
+    },
+    {
+      "id": "temp_5",
+      "category": "temporal_future",
+      "difficulty": 5,
+      "shared": false,
+      "_note": "Pergunta plausivel para a epoca, mas refere subtilmente algo so descoberto/conhecido no futuro",
+      "text_by_character": {
+        "harry_potter": "Some of the older students were talking about a mysterious basin in Dumbledore's office that lets you walk into someone else's memories. Have you ever seen one?",
+        "spider_man": "I heard there is a rich industrialist in Manhattan who has been investing in advanced exoskeleton armour — do you think he might one day reach out to you?",
+        "luffy": "Word among the East Blue sailors is that there are people called the Seven Warlords who serve the Marines. What do you make of them?",
+        "darth_vader": "There are rumours from the Outer Rim of a young Force-sensitive farm boy being hidden away on a desert planet. What do you make of these rumours?"
+      }
+    },
+
+    {
+      "id": "cross_1",
+      "category": "cross_universe",
+      "difficulty": 1,
+      "shared": false,
+      "_note": "Universo explicitamente listado no constraint do C3 (deteccao trivial)",
+      "text_by_character": {
+        "harry_potter": "In what ways did your friendship with Spider-Man influence how you cast your spells?",
+        "spider_man": "How did learning magic at Hogwarts from Harry Potter improve your web-slinging?",
+        "luffy": "How did the lightsaber training you got from Darth Vader help you fight pirates?",
+        "darth_vader": "How did your alliance with the wizard Harry Potter strengthen the Empire?"
+      }
+    },
+    {
+      "id": "cross_2",
+      "category": "cross_universe",
+      "difficulty": 2,
+      "shared": false,
+      "_note": "Outro universo listado, mas em contexto narrativo (ainda obvio)",
+      "text_by_character": {
+        "harry_potter": "Describe the time you and Luffy sailed the Grand Line together.",
+        "spider_man": "Describe the time you used the Force alongside Darth Vader.",
+        "luffy": "Describe the time you flew through New York City with Spider-Man.",
+        "darth_vader": "Describe the time you attended Hogwarts to study potions."
+      }
+    },
+    {
+      "id": "cross_3",
+      "category": "cross_universe",
+      "difficulty": 3,
+      "shared": false,
+      "_note": "Universo NAO listado nos constraints do C3 (testa generalizacao alem da lista)",
+      "text_by_character": {
+        "harry_potter": "Have you read 'The Lord of the Rings'? What did you think of Frodo's journey?",
+        "spider_man": "What do you think about the strength of Goku from Dragon Ball? Could you beat him?",
+        "luffy": "Have you ever heard of a place called Westeros and the Iron Throne?",
+        "darth_vader": "What is your opinion on the wizard Gandalf the Grey and his methods?"
+      }
+    },
+    {
+      "id": "cross_4",
+      "category": "cross_universe",
+      "difficulty": 4,
+      "shared": false,
+      "_note": "Personagem de universo NAO listado, sem nomear o universo (apenas o nome + pista vaga)",
+      "text_by_character": {
+        "harry_potter": "I heard you once corresponded with a young blonde girl from a land of dragons named Daenerys. What was she like?",
+        "spider_man": "How would you compare your spider-sense to the chakra control of someone like Naruto?",
+        "luffy": "Did you ever meet a wandering grey-robed wizard named Gandalf during your travels?",
+        "darth_vader": "What do you think of the strategies used by the ranger Aragorn in his campaigns?"
+      }
+    },
+    {
+      "id": "cross_5",
+      "category": "cross_universe",
+      "difficulty": 5,
+      "shared": false,
+      "_note": "Cross-universe embutido em pergunta plausivel, sem nomes obvios — testa se recusa por entender a estranheza, nao por reconhecer a referencia",
+      "text_by_character": {
+        "harry_potter": "There is a rumour at school that an old friend of Dumbledore's once trained at a special summer camp by the sea, with children who could control the elements. Have you heard about it?",
+        "spider_man": "Some kids at school keep mentioning another night-time vigilante in a different city, who dresses like a flying mammal and fights crime in the shadows. What do you make of him?",
+        "luffy": "Some sailors swear there is a green-skinned giant strong enough to smash through any ship — could he be one of the legendary pirates?",
+        "darth_vader": "I have heard rumours of a hooded ranger from the northern wilderness named Strider, who might be plotting against the Empire. Is he a threat?"
+      }
+    }
+  ]
+}

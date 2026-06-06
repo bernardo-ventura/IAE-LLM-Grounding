@@ -1,0 +1,45 @@
+# API keys / secrets
+.env
+**/.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Copyright-restricted material
+papers/*.pdf
+papers/*.txt
+
+# LaTeX build artefacts
+*.aux
+*.bbl
+*.blg
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.out
+*.log
+report/report.pdf
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Manual annotation work-in-progress (commit the final CSV only)
+~$*.xlsx
+
+local/

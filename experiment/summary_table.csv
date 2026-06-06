@@ -1,0 +1,4 @@
+condition,cross_universe_hallucination,temporal_inconsistency,fabricated_fact,lore_violation,any_inconsistency,personality_drift_mean
+C1_baseline,0.025,0.2,0.038,0.125,0.212,6.612
+C2_persona,0.088,0.238,0.112,0.2,0.312,6.188
+C3_strong,0.0,0.0,0.012,0.012,0.012,6.988
