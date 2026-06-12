@@ -20,13 +20,6 @@ We compare three prompt-engineering strategies — minimal time anchor (C1), per
 │   ├── annotations_auto.csv          # 240 judge annotations
 │   ├── annotations_manual.csv        # 48 manual annotations (validation)
 │   └── results_*.png                 # Figures used in the report
-│
-├── report/                           # LaTeX source of the report
-│   ├── report.tex
-│   └── results_*.png
-│
-├── teacher-instructions.txt          # Course assignment brief
-└── work-proposal.txt                 # Original 1-page topic proposal
 ```
 
 ## Reproducing the experiment
